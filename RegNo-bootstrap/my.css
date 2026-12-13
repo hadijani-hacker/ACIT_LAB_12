@@ -1,0 +1,22 @@
+/* Custom CSS for Abdullah's responsive portfolio */
+:root { --brand-green: #13834d; --deep-green: #075c38; --soft-bg: #f1f7f3; }
+html { scroll-behavior: smooth; }
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #1d2b24; }
+.site-nav { background: var(--deep-green); }
+.brand-icon { display:inline-grid; place-items:center; width:34px; height:34px; margin-right:6px; border-radius:9px; background:#fff; color:var(--deep-green); font-size:.85rem; }
+.hero-section { color:#fff; background:linear-gradient(120deg,#064b30,#13834d); }
+.min-vh-75 { min-height:75vh; }
+.accent-text { color:#b8f3d0; }
+.hero-monogram { display:grid; place-items:center; width:min(290px,75vw); aspect-ratio:1; margin:auto; border:10px solid rgba(255,255,255,.2); border-radius:50%; background:rgba(255,255,255,.1); font-size:6rem; font-weight:800; letter-spacing:-.08em; }
+.section-space { padding:5rem 0; }
+.bg-soft { background:var(--soft-bg); }
+.section-kicker { color:var(--brand-green); font-size:.8rem; font-weight:800; letter-spacing:.16em; }
+.section-title { font-size:clamp(2rem,4vw,3rem); font-weight:800; letter-spacing:-.04em; }
+.project-card { overflow:hidden; border:0; border-radius:16px; box-shadow:0 8px 25px rgba(20,50,35,.08); transition:transform .2s ease, box-shadow .2s ease; }
+.project-card:hover { transform:translateY(-5px); box-shadow:0 14px 30px rgba(20,50,35,.14); }
+.project-card .card-img-top { height:190px; object-fit:cover; }
+.skill-box { height:100%; padding:1.5rem; border:1px solid #dce9e0; border-radius:14px; background:#fff; }
+.contact-form { padding:1.5rem; border:1px solid #e0ebe4; border-radius:16px; box-shadow:0 8px 25px rgba(20,50,35,.06); }
+.form-control:focus, .form-select:focus { border-color:var(--brand-green); box-shadow:0 0 0 .2rem rgba(19,131,77,.15); }
+.site-footer { color:#fff; background:#063d28; }
+@media (max-width:767.98px) { .section-space { padding:3.5rem 0; } .hero-section .display-3 { font-size:2.7rem; } .hero-monogram { font-size:4.5rem; } }
